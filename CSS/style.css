@@ -1,0 +1,175 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-size:20px;
+    font-family: Arial, sans-serif;
+
+}
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+header {
+    width: 100%;
+    height: 60px;
+}
+
+header nav {
+    display: flex; /*Justifica el contenido en una fila */
+    justify-content: flex-end;
+}
+
+header nav .nav-right-section {
+    width: 250px;
+    height: auto; 
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+
+nav .nav-right-section a {
+    margin-right: 10px;
+    color: #000000;;
+}
+
+nav .nav-right-section .menu-icon {
+    background-image: url('https://static.thenounproject.com/png/756729-200.png'); /* Icono de menú */
+    background-repeat: no-repeat; /* No repetir la imagen */
+    background-position: center; /* Centrar la imagen */
+    background-size: contain; /* Ajustar el tamaño de la imagen al contenedor */
+    width: 30px;
+    height: 25px;
+}
+
+nav .nav-right-section img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%; /* Hacer la imagen circular */
+}
+
+main {
+    margin-top: 150px;
+    text-align: center;
+
+}
+
+main .main-logo {
+    width: 530px;
+    margin: 0 auto;
+    margin-bottom: 35px;
+}
+main .main-logo img {
+    width: 300px;
+}
+
+main .main-input {
+    width: 530px;
+    margin: 0 auto;
+    margin-bottom: 35px;
+}
+
+main .main-input-container {
+    width: 525px;
+    border-radius: 100px;
+    border: 1px solid #dfe1e5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .main-input input {
+    width: 450px;
+    height: 40px;
+    border: none;
+    outline: none; /* Eliminar el borde al enfocar */
+    
+}
+
+main .main-input-container:hover {
+    box-shadow: 0 1px 6px 0 #20212447;
+    border-color: #20212500
+}
+
+main .main-input-container .search-icon {
+    background-image: url('https://previews.123rf.com/images/feelisgood/feelisgood1709/feelisgood170900869/85757498-flat-magnifier-icon-magnifying-glass-sign-loupe-button-quick-and-easy-recolorable-shape-isolated.jpg'); /* Icono de búsqueda */
+    background-repeat: no-repeat; /* No repetir la imagen */
+    background-position: center; /* Centrar la imagen */
+    background-size: contain; /* Ajustar el tamaño de la imagen al contenedor */
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+}
+
+main .main-input-container .micro-icon {
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/e8/Google_mic.svg'); /* Icono de micrófono */
+    background-repeat: no-repeat; /* No repetir la imagen */
+    background-position: center; /* Centrar la imagen */
+    background-size: contain; /* Ajustar el tamaño de la imagen al contenedor */
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+main .main-buttons {
+    width: 530px;
+    margin: 0 auto;
+}
+
+main .main-buttons div {
+    display: inline-block;
+}
+
+main .main-buttons button {
+    height: 36px;
+    background-color: #f2f2f2;
+    border: none;
+    font-size: 14px;
+    color: #5f6368;
+    border-radius: 5px;
+    padding: 0 15px;
+    margin-right: 15px;
+}
+
+main .main-buttons button:hover {
+    box-shadow: 0 1px 1px rgba(0,0,0,.1);
+    background-color: #f8f8f8;
+    border: 1px solid #c6c6c6;
+    cursor: pointer;
+    color: #222;
+}
+
+footer {
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    font-size: 13px;
+    background-color: #f2f2f2;
+    border-top: 1px solid #e4e4e4;
+}
+
+footer ul {
+    margin: 10px;
+    list-style: none;
+    display: flex;
+    padding-left: 30px;
+}
+
+footer .footer-left {
+    justify-content: left;
+}
+
+footer .footer-right {
+    justify-content: right;
+}
+
+footer ul li a {
+    margin: 10px;
+    color: #5f6368
+}
